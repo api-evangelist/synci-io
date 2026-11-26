@@ -64,18 +64,35 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Synci provides a bank synchronization platform that enables AI assistants, budgeting apps like YNAB and Actual Budget, and spreadsheet tools to access and sync financial data from thousands of banks worldwide. Users can connect their bank accounts once and retrieve transactions, balances, and historical data for use in chatbots, automation, and personal finance management. The service supports over 2,900 institutions across 32 countries, offering secure, real‑time data access with customizable retention periods and integration destinations.
+Synci provides a bank synchronization platform that enables AI assistants, budgeting tools, and spreadsheet applications to access and aggregate financial data from thousands of banks worldwide. Users can connect their bank accounts once and then retrieve balances, transactions, and insights through integrations with ChatGPT, Claude, YNAB, Actual Budget, Lunch Money, Google Sheets, Notion, and SimpleFIN. The service supports over 2,900 institutions across 32 countries, offering secure, read‑only access via open‑banking standards and proprietary connectors. Synci aims to simplify personal finance management and empower developers to build finance‑aware AI experiences.
 
-**Areas:** Company · Banking · AI · Finance · Integration
+**Areas:** Company · FinTech · Banking · AI · Integration
 
 ## Synci on APIs.io
 
 Everything profiled for Synci is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/synci-io/](https://apis.io/providers/synci-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (19)
 
-- [Synci API](https://apis.io/apis/synci-io/synci-api/) — Synci API providing financial data integration
-- [Synci API](https://apis.io/apis/synci-io/synci-io-api/) — Synci API as documented publicly: 2 operations. Contract generated from the documentation by API Evangelist (2026-11-25); not the provider's own document.
+- [Synci Accounts API](https://apis.io/apis/synci-io/synci-io-accounts-api/) — The Accounts API from Synci — 10 operation(s) for accounts.
+- [Synci Connections API](https://apis.io/apis/synci-io/synci-io-connections-api/) — The Connections API from Synci — 6 operation(s) for connections.
+- [Synci Google Sheets API](https://apis.io/apis/synci-io/synci-io-google-sheets-api/) — The Google Sheets API from Synci — 6 operation(s) for google sheets.
+- [Synci Imports API](https://apis.io/apis/synci-io/synci-io-imports-api/) — The Imports API from Synci — 6 operation(s) for imports.
+- [Synci Institutions API](https://apis.io/apis/synci-io/synci-io-institutions-api/) — The Institutions API from Synci — 3 operation(s) for institutions.
+- [Synci Investments API](https://apis.io/apis/synci-io/synci-io-investments-api/) — The Investments API from Synci — 9 operation(s) for investments.
+- [Synci Loans API](https://apis.io/apis/synci-io/synci-io-loans-api/) — The Loans API from Synci — 8 operation(s) for loans.
+- [Synci Lunch Money API](https://apis.io/apis/synci-io/synci-io-lunch-money-api/) — The Lunch Money API from Synci — 5 operation(s) for lunch money.
+- [Synci Manual accounts API](https://apis.io/apis/synci-io/synci-io-manual-accounts-api/) — The Manual accounts API from Synci — 2 operation(s) for manual accounts.
+- [Synci Notion API](https://apis.io/apis/synci-io/synci-io-notion-api/) — The Notion API from Synci — 7 operation(s) for notion.
+- [Synci Rule Logs API](https://apis.io/apis/synci-io/synci-io-rule-logs-api/) — The Rule Logs API from Synci — 4 operation(s) for rule logs.
+- [Synci Rules API](https://apis.io/apis/synci-io/synci-io-rules-api/) — The Rules API from Synci — 9 operation(s) for rules.
+- [Synci Simple FIN API](https://apis.io/apis/synci-io/synci-io-simplefin-api/) — The SimpleFIN API from Synci — 5 operation(s) for simplefin.
+- [Synci Transactions API](https://apis.io/apis/synci-io/synci-io-transactions-api/) — The Transactions API from Synci — 4 operation(s) for transactions.
+- [Synci Transfer Links API](https://apis.io/apis/synci-io/synci-io-transfer-links-api/) — The Transfer Links API from Synci — 4 operation(s) for transfer links.
+- [Synci Transfer Logs API](https://apis.io/apis/synci-io/synci-io-transfer-logs-api/) — The Transfer Logs API from Synci — 4 operation(s) for transfer logs.
+- [Synci User API](https://apis.io/apis/synci-io/synci-io-user-api/) — The User API from Synci — 1 operation(s) for user.
+- [Synci Webhooks API](https://apis.io/apis/synci-io/synci-io-webhooks-api/) — The Webhooks API from Synci — 5 operation(s) for webhooks.
+- [Synci YNAB API](https://apis.io/apis/synci-io/synci-io-ynab-api/) — The YNAB API from Synci — 7 operation(s) for ynab.
 
 ### Published properties
 
@@ -87,11 +104,22 @@ Event-driven and webhook contracts.
 
 - [Synci Io Webhooks](https://apis.io/asyncapis/synci-io/synci-io-webhooks/)
 
-#### JSON Schema (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Synci Agentic Access](https://apis.io/agentic-access/synci-io/synci-io-agentic-access/)
+
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
-- [PostFinanceConnectionsConnectionidSetupCompleteResponse](https://apis.io/schemas/synci-io/synci-io-post-finance-connections-connectionid-setup-complete-response/)
+- [CreateTransactionRequest](https://apis.io/schemas/synci-io/synci-io-create-transaction-request/)
+- [FinancialAccountResource](https://apis.io/schemas/synci-io/synci-io-financial-account-resource/)
+- [FinancialConnectionResource](https://apis.io/schemas/synci-io/synci-io-financial-connection-resource/)
+- [TransactionResource](https://apis.io/schemas/synci-io/synci-io-transaction-resource/)
+- [UpdateFinancialAccountRequest](https://apis.io/schemas/synci-io/synci-io-update-financial-account-request/)
+- [UpdateTransactionRequest](https://apis.io/schemas/synci-io/synci-io-update-transaction-request/)
 
 #### JSON-LD (1)
 
@@ -136,61 +164,58 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://synci.io/)
 - [Documentation](https://docs.synci.io)
-- [Getting started](https://docs.synci.io/api-reference/connections/complete-the-setup)
-- [API reference](https://docs.synci.io/api-reference/connections/list-all-financial-connections)
+- [Getting started](https://synci.io/pricing)
+- [API reference](https://synci.io/open-banking)
 - [Pricing](https://synci.io/pricing)
 - [Support](https://help.synci.io)
+- [Changelog](https://feedback.synci.io/changelog)
 - [Blog](https://synci.io/blog)
 - [Trust centre](https://trust.synci.io/)
 - [Terms of service](https://synci.io/terms)
 - [Privacy policy](https://synci.io/privacy)
 - [GitHub](https://github.com/synciio)
-- [Status](https://status.synci.io)
 
 ## API Evangelist rating
 
-**Kin Score 63.2** — strong · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 70.2** — exemplar · rubric 0.27.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 83.9 |
-| Contract quality | 56.1 |
+| Discoverability | 66.1 |
+| Contract quality | 67.2 |
 | Contract governance | 79.1 |
-| Operational transparency | 56.7 |
-| Developer ergonomics | 57.1 |
-| Access clarity | 54.9 |
+| Operational transparency | 62.6 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 71.6 |
 
-**Agent readiness 52.9** — agent-ready (gated down from agent-native)
+**Agent readiness 65.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | verified |
-| Agent Skills | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | deployed |
+| Consent Identity | — |
 | Agent Card | conformant |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
+| Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | yes |
-| Markdown Negotiation | yes |
 
-**Regulatory alignment 30.4** — Banking & Open Finance
+**Regulatory alignment 34.8** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/synci-io/](https://apis.io/providers/synci-io/).
 
